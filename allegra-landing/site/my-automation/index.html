@@ -393,10 +393,6 @@ a.btn.wa::before{content:"";width:22px;height:22px;flex:none;border-radius:6px;b
 .card3d.feat p{color:var(--muted);margin-top:6px}
 @media(max-width:900px){.suivi-head{grid-template-columns:1fr}.suivi-grid{grid-template-columns:1fr 1fr}.card3d.feat{grid-template-columns:1fr}.card3d.feat .btn{justify-self:start}}
 @media(max-width:600px){.suivi-grid{grid-template-columns:1fr}}
-/* bouton WhatsApp officiel : rond vert */
-.fab{width:60px;height:60px;padding:0!important;border-radius:50%!important;background:#25d366!important;place-items:center;justify-content:center;box-shadow:0 10px 24px -6px rgba(37,211,102,.55),0 4px 10px rgba(0,0,0,.18)!important}
-.fab svg{display:block}
-@media(max-width:900px){.fab{display:flex!important}}
 </style>
 </head>
 <body>
@@ -511,7 +507,7 @@ a.btn.wa::before{content:"";width:22px;height:22px;flex:none;border-radius:6px;b
     <div class="suivi-grid">
       <article class="card3d rv"><div class="ico"><img src="media/3d_check_mark_button.png" alt="" width="180" height="180" loading="lazy"></div><h3>Mis à jour en un clic</h3><p>Votre équipe fait avancer chaque dossier depuis un tableau de bord simple.</p></article>
       <article class="card3d rv"><div class="ico"><img src="media/3d_mobile_phone.png" alt="" width="180" height="180" loading="lazy"></div><h3>Suivi sur son téléphone</h3><p>Le client ou le parent se connecte avec un code reçu sur WhatsApp et voit où en est son dossier.</p></article>
-      <article class="card3d rv"><div class="ico"><img src="media/3d_speech_balloon.png" alt="" width="180" height="180" loading="lazy"></div><h3>Prévenu à chaque étape</h3><p>Un message WhatsApp part tout seul dès que le dossier avance.</p></article>
+      <article class="card3d rv"><div class="ico"><img src="media/3d_whatsapp.png" alt="" width="180" height="180" loading="lazy"></div><h3>Prévenu à chaque étape</h3><p>Un message WhatsApp part tout seul dès que le dossier avance.</p></article>
       <article class="card3d rv"><div class="ico"><img src="media/3d_alarm_clock.png" alt="" width="180" height="180" loading="lazy"></div><h3>Rappels avant échéance</h3><p>Paiements, documents, dates limites : le rappel part tout seul, au bon moment.</p></article>
       <article class="card3d rv"><div class="ico"><img src="media/3d_bar_chart.png" alt="" width="180" height="180" loading="lazy"></div><h3>Le récap du matin</h3><p>Chaque matin, le responsable reçoit l'essentiel : ce qui avance, ce qui bloque, ce qui arrive.</p></article>
       <article class="card3d dark rv"><div class="ico"><img src="media/3d_puzzle_piece.png" alt="" width="180" height="180" loading="lazy"></div><h3>Adapté à votre activité</h3><p>École ou université (minerval, frais), transport et transit (marchandise), agence, cabinet, entreprise, institution.</p><a class="btn btn-accent wa" href="#">Le voir pour mon activité</a></article>
@@ -523,7 +519,7 @@ a.btn.wa::before{content:"";width:22px;height:22px;flex:none;border-radius:6px;b
     <div class="sol">
       <article class="card3d feat rv"><div class="ico"><img src="media/3d_check_mark_button.png" alt="" width="180" height="180" loading="lazy"></div><div><h3>Suivi des dossiers</h3><p>Inscriptions, colis, demandes, dossiers clients : votre client suit l'avancement sur son téléphone et il est prévenu sur WhatsApp à chaque étape.</p></div><a class="btn btn-dark" href="#suivi">Voir le Système de Suivi</a></article>
       <article class="card3d rv"><div class="ico"><img src="media/3d_shopping_cart.png" alt="" width="180" height="180" loading="lazy"></div><h3>Ventes et stock</h3><p>Chaque vente met à jour le stock. Alerte avant la rupture, liste de ce qu'il faut racheter.</p></article>
-      <article class="card3d rv"><div class="ico"><img src="media/3d_speech_balloon.png" alt="" width="180" height="180" loading="lazy"></div><h3>WhatsApp et clients</h3><p>Confirmations de commande, réponses aux questions fréquentes, nouvelles envoyées au bon moment.</p></article>
+      <article class="card3d rv"><div class="ico"><img src="media/3d_whatsapp.png" alt="" width="180" height="180" loading="lazy"></div><h3>WhatsApp et clients</h3><p>Confirmations de commande, réponses aux questions fréquentes, nouvelles envoyées au bon moment.</p></article>
       <article class="card3d rv"><div class="ico"><img src="media/3d_alarm_clock.png" alt="" width="180" height="180" loading="lazy"></div><h3>Relances</h3><p>Paiements en retard, rendez-vous, devis sans réponse : le rappel part tout seul, à la bonne date.</p></article>
       <article class="card3d rv"><div class="ico"><img src="media/3d_bar_chart.png" alt="" width="180" height="180" loading="lazy"></div><h3>Rapports et bilans</h3><p>Le bilan du jour ou de la semaine arrive sur votre téléphone, sans que personne ne le prépare.</p></article>
       <article class="card3d rv"><div class="ico"><img src="media/3d_delivery_truck.png" alt="" width="180" height="180" loading="lazy"></div><h3>Commandes et fournisseurs</h3><p>Les besoins sont listés, classés par fournisseur, et vous savez quoi commander chaque matin.</p></article>
@@ -692,7 +688,7 @@ a.btn.wa::before{content:"";width:22px;height:22px;flex:none;border-radius:6px;b
 </div>
 </div>
 
-<a class="fab wa" href="#" aria-label="Nous écrire sur WhatsApp"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path fill="#fff" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+<a class="fab wa" href="#"><img src="media/whatsapp.png" alt="" width="28" height="28">WhatsApp</a>
 
 <script>
 document.documentElement.classList.add('js');
@@ -778,9 +774,9 @@ if(matchMedia('(pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion: r
 const tk=[...document.querySelectorAll('#tasks .task')];let ti=0;
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{tk.forEach((t,n)=>t.classList.toggle('on',n===ti));ti=(ti+1)%tk.length},900);
 /* workflow : exemples */
-const CI={dossier:{t:[['check_mark_button','Dossier mis à jour','Un clic dans le tableau de bord'],['mobile_phone','Étape visible','Le client la voit sur son téléphone']],q:'Échéance proche ?',y:['alarm_clock','Rappel au client','« Le paiement est attendu vendredi »'],n:['speech_balloon','Message WhatsApp','« Votre dossier est passé à l\'étape suivante »']},
-vente:{t:[['mobile_phone','Nouvelle vente','Notée sur le téléphone du vendeur'],['package','Mettre à jour le stock','Tout de suite, sans recompter']],q:'Stock bas ?',y:['bell','Alerte au patron','« Il reste 3 sacs, pensez à racheter »'],n:['speech_balloon','Vente sur WhatsApp','Avec le stock restant']},
-commande:{t:[['speech_balloon','Message WhatsApp reçu','Un client passe commande'],['ledger','Enregistrer la commande','Client, produits, quantités']],q:'Produits disponibles ?',y:['check_mark_button','Confirmer au client','Commande confirmée, équipe prévenue'],n:['spiral_calendar','Proposer une date','Le client est tenu au courant']},
+const CI={dossier:{t:[['check_mark_button','Dossier mis à jour','Un clic dans le tableau de bord'],['mobile_phone','Étape visible','Le client la voit sur son téléphone']],q:'Échéance proche ?',y:['alarm_clock','Rappel au client','« Le paiement est attendu vendredi »'],n:['whatsapp','Message WhatsApp','« Votre dossier est passé à l\'étape suivante »']},
+vente:{t:[['mobile_phone','Nouvelle vente','Notée sur le téléphone du vendeur'],['package','Mettre à jour le stock','Tout de suite, sans recompter']],q:'Stock bas ?',y:['bell','Alerte au patron','« Il reste 3 sacs, pensez à racheter »'],n:['whatsapp','Vente sur WhatsApp','Avec le stock restant']},
+commande:{t:[['whatsapp','Message WhatsApp reçu','Un client passe commande'],['ledger','Enregistrer la commande','Client, produits, quantités']],q:'Produits disponibles ?',y:['check_mark_button','Confirmer au client','Commande confirmée, équipe prévenue'],n:['spiral_calendar','Proposer une date','Le client est tenu au courant']},
 relance:{t:[['alarm_clock','Chaque matin à 8 h','Le système vérifie tout seul'],['receipt','Chercher les retards','Paiements et factures à échéance']],q:'Un retard trouvé ?',y:['envelope','Rappel au client','Un message poli, au bon moment'],n:['check_mark_button','Rien à faire','Vous n\'êtes pas dérangé']},
 soir:{t:[['alarm_clock','Chaque soir à 19 h','Fin de journée'],['bar_chart','Calculer les chiffres','Ventes, stock, relances du jour']],q:'Produits à racheter ?',y:['delivery_truck','Liste du fournisseur','Prête pour demain matin'],n:['mobile_phone','Bilan sur WhatsApp','Le résumé de la journée']}};
 const wfs=document.getElementById('circuit');
