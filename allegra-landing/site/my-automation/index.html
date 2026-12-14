@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>My automation · Le travail répétitif, fait tout seul</title>
-<meta name="description" content="Nous automatisons les tâches que votre équipe fait encore à la main : ventes, stock, messages WhatsApp, relances, rapports. Démonstration gratuite de 15 minutes.">
+<meta name="description" content="Nous automatisons les tâches que votre équipe fait encore à la main : suivi des dossiers, messages WhatsApp, relances, ventes et stock, rapports. Démonstration gratuite de 15 minutes.">
 <meta property="og:title" content="My automation · Le travail répétitif, fait tout seul">
-<meta property="og:description" content="Ventes, stock, WhatsApp, relances, rapports : nous automatisons votre travail répétitif. Démonstration gratuite de 15 minutes.">
+<meta property="og:description" content="Suivi des dossiers, WhatsApp, relances, ventes et stock, rapports : nous automatisons votre travail répétitif. Démonstration gratuite de 15 minutes.">
 <meta property="og:image" content="media/logo_my_automation.png">
 <link rel="icon" href="media/logo_my_automation.png">
 
@@ -378,6 +378,25 @@ a.btn.wa::before{content:"";width:22px;height:22px;flex:none;border-radius:6px;b
 .ctafig img{width:100%;height:100%;object-fit:cover}
 .ctafig .bubble{position:absolute;left:16px;right:16px;bottom:16px;max-width:none;background:rgba(18,20,42,.72)}
 @media(max-width:900px){.solhead{grid-template-columns:1fr}}
+
+/* Système de Suivi */
+.suivi-head{display:grid;grid-template-columns:6fr 6fr;gap:clamp(20px,4vw,48px);align-items:center;margin-bottom:24px}
+.suivi-head h2{margin-top:14px}
+.suivi-head .lead{color:var(--muted);margin-top:18px;font-size:clamp(17px,1.4vw,20px)}
+.suivi-head .pimg{aspect-ratio:16/9}
+.suivi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;perspective:1000px}
+.suivi-grid .card3d p{color:var(--muted);margin-top:8px}
+.suivi-grid .card3d.dark p{color:var(--night-muted)}
+.suivi-grid .card3d .btn{margin-top:18px}
+.card3d.feat{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center;background:linear-gradient(120deg,#ffffff 0%,#dddcfb 100%)}
+.card3d.feat .ico{margin-bottom:0}
+.card3d.feat p{color:var(--muted);margin-top:6px}
+@media(max-width:900px){.suivi-head{grid-template-columns:1fr}.suivi-grid{grid-template-columns:1fr 1fr}.card3d.feat{grid-template-columns:1fr}.card3d.feat .btn{justify-self:start}}
+@media(max-width:600px){.suivi-grid{grid-template-columns:1fr}}
+/* bouton WhatsApp officiel : rond vert */
+.fab{width:60px;height:60px;padding:0!important;border-radius:50%!important;background:#25d366!important;place-items:center;justify-content:center;box-shadow:0 10px 24px -6px rgba(37,211,102,.55),0 4px 10px rgba(0,0,0,.18)!important}
+.fab svg{display:block}
+@media(max-width:900px){.fab{display:flex!important}}
 </style>
 </head>
 <body>
@@ -396,6 +415,7 @@ a.btn.wa::before{content:"";width:22px;height:22px;flex:none;border-radius:6px;b
   <header class="nav">
     <a class="brand" href="#"><img src="media/wordmark_ink.png" alt="My automation" width="170" height="25"></a>
     <nav class="links" aria-label="Sections">
+      <a href="#suivi">Système de Suivi</a>
       <a href="#solutions">Solutions</a>
       <a href="#circuit">Le circuit</a>
       <a href="#exemple">Exemple</a>
@@ -470,18 +490,38 @@ a.btn.wa::before{content:"";width:22px;height:22px;flex:none;border-radius:6px;b
 
   <section class="sec" id="video">
     <div class="b b-night vidwide rv">
-      <video src="media/video.mp4" poster="media/poster.jpg" controls playsinline preload="none"></video>
+      <video src="media/video.mp4" poster="media/poster.jpg" controls playsinline preload="none"></video><!-- VIDEO_SUIVI -->
       <div>
-        <h2>Comprendre en 1 minute.</h2>
-        <p>Regardez comment une tâche faite à la main devient un système qui tourne tout seul, de la première action jusqu'au message sur votre téléphone.</p>
+        <h2>Le Système de Suivi en 1 minute.</h2>
+        <p>Votre équipe met à jour chaque dossier en un clic. Votre client le suit sur son téléphone et reçoit un message WhatsApp à chaque étape. Regardez comment ça marche.</p>
         <a class="btn btn-accent wa" href="#">Le voir pour mon entreprise</a>
       </div>
     </div>
   </section>
 
+  <section class="sec" id="suivi">
+    <div class="suivi-head">
+      <div class="rv">
+        <span class="pill">Notre système phare</span>
+        <h2>Le Système de Suivi : chaque dossier, suivi de bout en bout.</h2>
+        <p class="lead">Fini les appels «&nbsp;où en est mon dossier&nbsp;?&nbsp;». Votre équipe avance, votre client voit tout de suite où il en est, et vous gardez le contrôle depuis votre téléphone.</p>
+      </div>
+      <figure class="pimg rv"><img src="media/ma3d_suivi.jpg" alt="Un dossier qui avance étape par étape jusqu'au téléphone du client, en 3D" width="1400" height="788" loading="lazy"></figure>
+    </div>
+    <div class="suivi-grid">
+      <article class="card3d rv"><div class="ico"><img src="media/3d_check_mark_button.png" alt="" width="180" height="180" loading="lazy"></div><h3>Mis à jour en un clic</h3><p>Votre équipe fait avancer chaque dossier depuis un tableau de bord simple.</p></article>
+      <article class="card3d rv"><div class="ico"><img src="media/3d_mobile_phone.png" alt="" width="180" height="180" loading="lazy"></div><h3>Suivi sur son téléphone</h3><p>Le client ou le parent se connecte avec un code reçu sur WhatsApp et voit où en est son dossier.</p></article>
+      <article class="card3d rv"><div class="ico"><img src="media/3d_speech_balloon.png" alt="" width="180" height="180" loading="lazy"></div><h3>Prévenu à chaque étape</h3><p>Un message WhatsApp part tout seul dès que le dossier avance.</p></article>
+      <article class="card3d rv"><div class="ico"><img src="media/3d_alarm_clock.png" alt="" width="180" height="180" loading="lazy"></div><h3>Rappels avant échéance</h3><p>Paiements, documents, dates limites : le rappel part tout seul, au bon moment.</p></article>
+      <article class="card3d rv"><div class="ico"><img src="media/3d_bar_chart.png" alt="" width="180" height="180" loading="lazy"></div><h3>Le récap du matin</h3><p>Chaque matin, le responsable reçoit l'essentiel : ce qui avance, ce qui bloque, ce qui arrive.</p></article>
+      <article class="card3d dark rv"><div class="ico"><img src="media/3d_puzzle_piece.png" alt="" width="180" height="180" loading="lazy"></div><h3>Adapté à votre activité</h3><p>École ou université (minerval, frais), transport et transit (marchandise), agence, cabinet, entreprise, institution.</p><a class="btn btn-accent wa" href="#">Le voir pour mon activité</a></article>
+    </div>
+  </section>
+
   <section class="sec" id="solutions">
-    <div class="solhead"><h2 class="rv">Ce qu'on peut faire tourner tout seul chez vous.</h2><figure class="pimg rv"><img src="media/px_hub.jpg" alt="Un système central relié à plusieurs tâches, en 3D" width="1400" height="788" loading="lazy"></figure></div>
+    <div class="solhead"><h2 class="rv">Ce qu'on peut faire tourner tout seul chez vous.</h2><figure class="pimg rv"><img src="media/ma3d_hub.jpg" alt="Un système central relié à plusieurs tâches, en 3D" width="1400" height="788" loading="lazy"></figure></div>
     <div class="sol">
+      <article class="card3d feat rv"><div class="ico"><img src="media/3d_check_mark_button.png" alt="" width="180" height="180" loading="lazy"></div><div><h3>Suivi des dossiers</h3><p>Inscriptions, colis, demandes, dossiers clients : votre client suit l'avancement sur son téléphone et il est prévenu sur WhatsApp à chaque étape.</p></div><a class="btn btn-dark" href="#suivi">Voir le Système de Suivi</a></article>
       <article class="card3d rv"><div class="ico"><img src="media/3d_shopping_cart.png" alt="" width="180" height="180" loading="lazy"></div><h3>Ventes et stock</h3><p>Chaque vente met à jour le stock. Alerte avant la rupture, liste de ce qu'il faut racheter.</p></article>
       <article class="card3d rv"><div class="ico"><img src="media/3d_speech_balloon.png" alt="" width="180" height="180" loading="lazy"></div><h3>WhatsApp et clients</h3><p>Confirmations de commande, réponses aux questions fréquentes, nouvelles envoyées au bon moment.</p></article>
       <article class="card3d rv"><div class="ico"><img src="media/3d_alarm_clock.png" alt="" width="180" height="180" loading="lazy"></div><h3>Relances</h3><p>Paiements en retard, rendez-vous, devis sans réponse : le rappel part tout seul, à la bonne date.</p></article>
@@ -498,7 +538,8 @@ a.btn.wa::before{content:"";width:22px;height:22px;flex:none;border-radius:6px;b
         <p>Chaque bloc est une étape. Quand quelque chose se passe, le système suit le chemin tout seul, décide quoi faire, et vous prévient. Choisissez un exemple :</p>
       </div>
       <div class="tabs" role="group" aria-label="Exemples d'automatisations">
-        <button type="button" aria-pressed="true" data-c="vente">Une vente</button>
+        <button type="button" aria-pressed="true" data-c="dossier">Un dossier qui avance</button>
+        <button type="button" aria-pressed="false" data-c="vente">Une vente</button>
         <button type="button" aria-pressed="false" data-c="commande">Une commande</button>
         <button type="button" aria-pressed="false" data-c="relance">Un paiement en retard</button>
         <button type="button" aria-pressed="false" data-c="soir">La fin de journée</button>
@@ -528,7 +569,7 @@ a.btn.wa::before{content:"";width:22px;height:22px;flex:none;border-radius:6px;b
   <section class="sec" id="exemple">
     <div class="split2 ex">
       <div class="rv">
-        <h2>Exemple concret : le système de stock.</h2>
+        <h2>Autre exemple : le système de stock.</h2>
         <p class="lead">Le vendeur enregistre la vente sur son téléphone. Le stock se met à jour, la vente arrive sur votre WhatsApp, et vous êtes prévenu avant qu'un produit manque. Essayez : appuyez sur « Simuler une vente ».</p>
         <ul class="minimsgs">
           <li><span class="pill">WhatsApp</span>Chaque vente, avec le stock restant</li>
@@ -555,9 +596,12 @@ a.btn.wa::before{content:"";width:22px;height:22px;flex:none;border-radius:6px;b
       <div class="b b-light rv">
         <h2>Fait pour les entreprises qui travaillent encore à la main.</h2>
         <p style="margin-top:16px;color:var(--muted)">Choisissez votre secteur : voici ce qu'on peut automatiser chez vous. Ce sont des exemples, on adapte toujours à votre façon de travailler.</p>
-        <figure class="pimg strip"><img src="media/px_panels.jpg" alt="Des panneaux de verre lavande, en 3D" width="1400" height="788" loading="lazy"></figure>
+        <figure class="pimg strip"><img src="media/ma3d_secteurs.jpg" alt="Une école, une boutique, un dépôt de transport, une pharmacie, des bureaux et un restaurant, en 3D" width="1400" height="788" loading="lazy"></figure>
         <div class="chips" role="group" aria-label="Votre secteur">
-          <button type="button" aria-pressed="true" data-k="b">Boutique</button>
+          <button type="button" aria-pressed="true" data-k="e">École</button>
+          <button type="button" aria-pressed="false" data-k="t">Transport</button>
+          <button type="button" aria-pressed="false" data-k="c">Agence, cabinet</button>
+          <button type="button" aria-pressed="false" data-k="b">Boutique</button>
           <button type="button" aria-pressed="false" data-k="q">Quincaillerie</button>
           <button type="button" aria-pressed="false" data-k="p">Pharmacie</button>
           <button type="button" aria-pressed="false" data-k="a">Alimentation</button>
@@ -567,8 +611,8 @@ a.btn.wa::before{content:"";width:22px;height:22px;flex:none;border-radius:6px;b
         </div>
       </div>
       <div class="b b-night rv" aria-live="polite">
-        <img id="shopI" class="shopimg" src="media/3d_convenience_store.png" alt="" width="180" height="180">
-        <h3 id="shopT">Chez une boutique</h3>
+        <img id="shopI" class="shopimg" src="media/3d_ledger.png" alt="" width="180" height="180">
+        <h3 id="shopT">Dans une école ou une université</h3>
         <ul id="shopL"></ul>
       </div>
     </div>
@@ -578,7 +622,7 @@ a.btn.wa::before{content:"";width:22px;height:22px;flex:none;border-radius:6px;b
     <div class="bento2">
       <div class="b b-light rv">
         <h2>Vous n'avez presque rien à faire.</h2>
-        <figure class="pimg strip"><img src="media/px_pipeline.jpg" alt="Des étapes qui s'enchaînent toutes seules, en 3D" width="1400" height="788" loading="lazy"></figure>
+        <figure class="pimg strip"><img src="media/ma3d_etapes.jpg" alt="Quatre étapes reliées : on en parle, on construit, on installe, on vous suit, en 3D" width="1400" height="788" loading="lazy"></figure>
         <ol class="steps">
           <li><span class="pill">Gratuit</span><b>On en parle</b>15 minutes sur WhatsApp : vous nous dites quelle tâche vous prend du temps.</li>
           <li><span class="pill soft">Quelques jours</span><b>On construit</b>Votre système, adapté à votre façon de travailler.</li>
@@ -597,7 +641,8 @@ a.btn.wa::before{content:"";width:22px;height:22px;flex:none;border-radius:6px;b
   <section class="sec faq" id="questions">
     <h2 class="rv">Vos questions</h2>
     <div class="rv">
-      <details><summary>Quelles tâches peut-on automatiser ?</summary><p>Celles qui se répètent et suivent toujours les mêmes étapes : noter une vente, mettre à jour un stock, confirmer une commande, relancer un client, préparer un bilan. Dites-nous la vôtre : on vous répond franchement si c'est faisable.</p></details>
+      <details><summary>Quelles tâches peut-on automatiser ?</summary><p>Celles qui se répètent et suivent toujours les mêmes étapes : suivre un dossier, noter une vente, mettre à jour un stock, confirmer une commande, relancer un client, préparer un bilan. Dites-nous la vôtre : on vous répond franchement si c'est faisable.</p></details>
+      <details><summary>Mes clients peuvent-ils suivre leur dossier eux-mêmes ?</summary><p>Oui. Avec le Système de Suivi, chaque client ou parent reçoit un code sur WhatsApp. Il se connecte et voit où en est son dossier sur son téléphone, sans avoir à vous appeler. Il est aussi prévenu à chaque étape.</p></details>
       <details><summary>Faut-il changer mes outils ?</summary><p>Non. Nous partons de ce que vous utilisez déjà, comme WhatsApp ou un fichier Excel, et le système s'adapte à vous.</p></details>
       <details><summary>Mon équipe n'est pas à l'aise avec la technologie.</summary><p>Ce n'est pas un problème. On garde les gestes les plus simples possible, souvent un seul geste sur le téléphone, et on forme votre équipe pendant l'installation.</p></details>
       <details><summary>Combien ça coûte ?</summary><p>Le prix dépend de votre entreprise et de ce qu'on automatise. On en parle pendant la démonstration, qui elle est gratuite.</p></details>
@@ -613,7 +658,7 @@ a.btn.wa::before{content:"";width:22px;height:22px;flex:none;border-radius:6px;b
       <a class="btn btn-accent wa" href="#">Demander ma démo gratuite sur WhatsApp</a>
       <p class="small">15 minutes, sans engagement. WhatsApp : +243 831 710 181 · ou <a href="#contact" style="color:#fff">laissez vos coordonnées</a></p>
     </div>
-    <figure class="ctafig"><img src="media/px_cubes.jpg" alt="Des blocs de données rangés, en 3D" width="1400" height="875" loading="lazy"><div class="bubble"><b>WhatsApp · 19:00</b>Bilan du jour envoyé. 3 relances parties. 2 produits à racheter demain.</div></figure>
+    <figure class="ctafig"><img src="media/ma3d_cta.jpg" alt="Un téléphone qui montre l'avancement, entouré d'un dossier, d'une cloche et d'un message, en 3D" width="1400" height="788" loading="lazy"><div class="bubble"><b>WhatsApp · 08:00</b>Récap du matin envoyé : les dossiers qui ont avancé, les rappels partis, ceux qui attendent.</div></figure>
   </section>
 
 
@@ -631,9 +676,9 @@ a.btn.wa::before{content:"";width:22px;height:22px;flex:none;border-radius:6px;b
         </div>
         <div class="row2">
           <label for="f-tel">Numéro WhatsApp<input id="f-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="+243 …" required></label>
-          <label for="f-type">Secteur<select id="f-type" name="type"><option>Boutique</option><option>Quincaillerie</option><option>Pharmacie</option><option>Alimentation</option><option>Dépôt</option><option>Restaurant</option><option>Services</option><option>Autre</option></select></label>
+          <label for="f-type">Secteur<select id="f-type" name="type"><option>École / université</option><option>Transport / transit</option><option>Agence / cabinet</option><option>Institution</option><option>Boutique</option><option>Quincaillerie</option><option>Pharmacie</option><option>Alimentation</option><option>Dépôt</option><option>Restaurant</option><option>Services</option><option>Autre</option></select></label>
         </div>
-        <label for="f-msg">Tâche à automatiser (facultatif)<textarea id="f-msg" name="msg" rows="4" placeholder="Ex. : je relance mes clients à la main chaque semaine, ou je note mes ventes dans un cahier."></textarea></label>
+        <label for="f-msg">Tâche à automatiser (facultatif)<textarea id="f-msg" name="msg" rows="4" placeholder="Ex. : les parents m'appellent tous les jours pour savoir où en est le minerval, ou je relance mes clients à la main."></textarea></label>
         <input id="f-piege" name="piege" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
         <p class="err" id="f-err" hidden>Merci d'indiquer votre nom et votre numéro WhatsApp.</p>
         <button class="btn btn-accent" type="submit">Envoyer ma demande</button>
@@ -643,11 +688,11 @@ a.btn.wa::before{content:"";width:22px;height:22px;flex:none;border-radius:6px;b
     </div>
   </section>
 
-  <footer><span>My automation · Kinshasa, RDC</span><span>WhatsApp +243 831 710 181</span><span>Illustrations 3D : Fluent Emoji (Microsoft, licence MIT) et Pexels</span></footer>
+  <footer><span>My automation · Kinshasa, RDC</span><span>WhatsApp +243 831 710 181</span><span>Illustrations 3D : Fluent Emoji (Microsoft, licence MIT) et My automation</span></footer>
 </div>
 </div>
 
-<a class="fab wa" href="#"><img src="media/whatsapp.png" alt="" width="28" height="28">WhatsApp</a>
+<a class="fab wa" href="#" aria-label="Nous écrire sur WhatsApp"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path fill="#fff" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
 
 <script>
 document.documentElement.classList.add('js');
@@ -678,8 +723,11 @@ if(matchMedia('(pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion: r
 }
 
 /* sur mesure */
-const IMG={b:'convenience_store',q:'toolbox',a:'shopping_cart',p:'pill',d:'delivery_truck',r:'fork_and_knife_with_plate',s:'telephone_receiver'};
-const SH={b:['Chez une boutique',['Chaque vente notée en un geste, stock à jour','Confirmation envoyée au client sur WhatsApp','Le bilan du soir sur votre téléphone']],
+const IMG={e:'ledger',t:'delivery_truck',c:'receipt',b:'convenience_store',q:'toolbox',a:'shopping_cart',p:'pill',d:'delivery_truck',r:'fork_and_knife_with_plate',s:'telephone_receiver'};
+const SH={e:['Dans une école ou une université',['Minerval et frais suivis pour chaque classe et chaque élève','Le parent voit où il en est sur son téléphone, avec un code reçu sur WhatsApp','Rappel envoyé tout seul avant chaque échéance']],
+t:['Dans le transport et le transit',['Chaque colis ou conteneur suivi étape par étape','Le client voit où est sa marchandise sans vous appeler','Un message WhatsApp à chaque arrivée ou départ']],
+c:['Dans une agence ou un cabinet',['Chaque dossier client suivi du dépôt jusqu\'à la fin','Le client sait où en est sa demande, sans relancer','Le récap du matin pour le responsable']],
+b:['Chez une boutique',['Chaque vente notée en un geste, stock à jour','Confirmation envoyée au client sur WhatsApp','Le bilan du soir sur votre téléphone']],
 q:['Chez une quincaillerie',['Ciment, tôles, peinture : stock suivi au sac, à la pièce ou au litre','Alerte avant qu\'un produit long à commander manque','La liste du matin, classée par fournisseur']],
 p:['Chez une pharmacie',['Chaque boîte vendue enregistrée','Alerte avant la rupture d\'un médicament demandé','La liste du matin pour le grossiste']],
 a:['Chez une alimentation',['Beaucoup de petits produits suivis sans effort','Alerte avant que le riz ou l\'huile manque','Le bilan du soir, même si vous êtes ailleurs']],
@@ -688,7 +736,7 @@ r:['Chez un restaurant',['Commandes reçues sur WhatsApp et confirmées','Suivi 
 s:['Dans une entreprise de services',['Rappels de rendez-vous envoyés tout seuls','Relance des paiements en retard','Un point chaque semaine sur votre activité']]};
 const cb=document.querySelectorAll('.chips button');
 function shop(key){cb.forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===key));document.getElementById('shopT').textContent=SH[key][0];const si=document.getElementById('shopI');si.src='media/3d_'+IMG[key]+'.png';si.classList.remove('pop');void si.offsetWidth;si.classList.add('pop');document.getElementById('shopL').innerHTML=SH[key][1].map(t=>`<li>${t}</li>`).join('')}
-cb.forEach(b=>b.onclick=()=>shop(b.dataset.k));shop('b');
+cb.forEach(b=>b.onclick=()=>shop(b.dataset.k));shop('e');
 
 
 /* formulaire : la demande part dans le Google Sheet et par email (Apps Script), puis WhatsApp s'ouvre avec le message prêt */
@@ -730,7 +778,8 @@ if(matchMedia('(pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion: r
 const tk=[...document.querySelectorAll('#tasks .task')];let ti=0;
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{tk.forEach((t,n)=>t.classList.toggle('on',n===ti));ti=(ti+1)%tk.length},900);
 /* workflow : exemples */
-const CI={vente:{t:[['mobile_phone','Nouvelle vente','Notée sur le téléphone du vendeur'],['package','Mettre à jour le stock','Tout de suite, sans recompter']],q:'Stock bas ?',y:['bell','Alerte au patron','« Il reste 3 sacs, pensez à racheter »'],n:['speech_balloon','Vente sur WhatsApp','Avec le stock restant']},
+const CI={dossier:{t:[['check_mark_button','Dossier mis à jour','Un clic dans le tableau de bord'],['mobile_phone','Étape visible','Le client la voit sur son téléphone']],q:'Échéance proche ?',y:['alarm_clock','Rappel au client','« Le paiement est attendu vendredi »'],n:['speech_balloon','Message WhatsApp','« Votre dossier est passé à l\'étape suivante »']},
+vente:{t:[['mobile_phone','Nouvelle vente','Notée sur le téléphone du vendeur'],['package','Mettre à jour le stock','Tout de suite, sans recompter']],q:'Stock bas ?',y:['bell','Alerte au patron','« Il reste 3 sacs, pensez à racheter »'],n:['speech_balloon','Vente sur WhatsApp','Avec le stock restant']},
 commande:{t:[['speech_balloon','Message WhatsApp reçu','Un client passe commande'],['ledger','Enregistrer la commande','Client, produits, quantités']],q:'Produits disponibles ?',y:['check_mark_button','Confirmer au client','Commande confirmée, équipe prévenue'],n:['spiral_calendar','Proposer une date','Le client est tenu au courant']},
 relance:{t:[['alarm_clock','Chaque matin à 8 h','Le système vérifie tout seul'],['receipt','Chercher les retards','Paiements et factures à échéance']],q:'Un retard trouvé ?',y:['envelope','Rappel au client','Un message poli, au bon moment'],n:['check_mark_button','Rien à faire','Vous n\'êtes pas dérangé']},
 soir:{t:[['alarm_clock','Chaque soir à 19 h','Fin de journée'],['bar_chart','Calculer les chiffres','Ventes, stock, relances du jour']],q:'Produits à racheter ?',y:['delivery_truck','Liste du fournisseur','Prête pour demain matin'],n:['mobile_phone','Bilan sur WhatsApp','Le résumé de la journée']}};
@@ -741,7 +790,7 @@ function circ(k){const d=CI[k];wfs.classList.add('swap');setTimeout(()=>{
   set('w3t',d.q);document.getElementById('w4i').src='media/3d_'+d.y[0]+'.png';set('w4t',d.y[1]);set('w4s',d.y[2]);
   document.getElementById('w5i').src='media/3d_'+d.n[0]+'.png';set('w5t',d.n[1]);set('w5s',d.n[2]);wfs.classList.remove('swap')},250);
   document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===k))}
-document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>circ(b.dataset.c));circ('vente');
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>circ(b.dataset.c));circ('dossier');
 
 /* apparitions (le contenu reste visible sans script) */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
