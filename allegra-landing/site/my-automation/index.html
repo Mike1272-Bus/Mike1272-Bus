@@ -393,6 +393,10 @@ a.btn.wa::before{content:"";width:22px;height:22px;flex:none;border-radius:6px;b
 .card3d.feat p{color:var(--muted);margin-top:6px}
 @media(max-width:900px){.suivi-head{grid-template-columns:1fr}.suivi-grid{grid-template-columns:1fr 1fr}.card3d.feat{grid-template-columns:1fr}.card3d.feat .btn{justify-self:start}}
 @media(max-width:600px){.suivi-grid{grid-template-columns:1fr}}
+/* vidéo Système de Suivi : format 16:9 */
+.vidwide.v169{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.vidwide.v169 video{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;border-radius:20px;background:#eef0f7}
+@media(max-width:900px){.vidwide.v169{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -485,8 +489,8 @@ a.btn.wa::before{content:"";width:22px;height:22px;flex:none;border-radius:6px;b
   </section>
 
   <section class="sec" id="video">
-    <div class="b b-night vidwide rv">
-      <video src="media/video.mp4" poster="media/poster.jpg" controls playsinline preload="none"></video><!-- VIDEO_SUIVI -->
+    <div class="b b-night vidwide v169 rv">
+      <video src="media/suivi.mp4" poster="media/suivi-poster.jpg" controls playsinline preload="none"></video>
       <div>
         <h2>Le Système de Suivi en 1 minute.</h2>
         <p>Votre équipe met à jour chaque dossier en un clic. Votre client le suit sur son téléphone et reçoit un message WhatsApp à chaque étape. Regardez comment ça marche.</p>
