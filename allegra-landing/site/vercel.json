@@ -4,6 +4,16 @@
       "src": "^/(.*)$",
       "has": [{ "type": "host", "value": "my-automation-rdc.vercel.app" }],
       "dest": "/my-automation/$1"
+    },
+    {
+      "src": "^/(.*)$",
+      "has": [{ "type": "host", "value": "myautomation.com.de" }],
+      "dest": "/my-automation/$1"
+    },
+    {
+      "src": "^/(.*)$",
+      "has": [{ "type": "host", "value": "www.myautomation.com.de" }],
+      "dest": "/my-automation/$1"
     }
   ]
 }
