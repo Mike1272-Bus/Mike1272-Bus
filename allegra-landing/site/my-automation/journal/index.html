@@ -43,7 +43,7 @@
   .pill.todo { background: #ECEEF6; color: #969CB4; }
   .bar { height: 10px; border-radius: 5px; background: #E8EBF6; margin-top: 14px; overflow: hidden; }
   .bar span { display: block; height: 100%; border-radius: 5px; background: var(--blue); }
-  video { display: block; width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--pale); margin-bottom: 18px; background: #fff; }
+  video { display: block; width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--pale); margin-bottom: 26px; background: #fff; }
   ol.line { list-style: none; margin: 6px 0 26px; padding: 0; position: relative; }
   ol.line::before { content: ""; position: absolute; left: 13px; top: 14px; bottom: 14px; width: 6px; border-radius: 3px; background: var(--pale); }
   ol.line li { position: relative; display: flex; align-items: center; gap: 14px; padding: 9px 0; }
@@ -82,7 +82,7 @@
   <h1>Le Système de Suivi</h1>
   <p class="lead">On le construit en public pour un cabinet de conseil qui a signé. Cette page change à chaque étape.</p>
 
-  <!-- ÉTAT : mettre à jour à chaque étape (numéro, largeur de la barre, classes des étapes) -->
+  <!-- ÉTAT : mettre à jour à chaque étape (numéro, largeur de la barre, vidéo de la ligne) -->
   <div class="card">
     <div class="progress-top">
       <strong>Étape 1 sur 5</strong>
@@ -93,13 +93,6 @@
 
   <video src="media/journal/ligne.mp4" poster="media/journal/ligne-poster.jpg" autoplay muted loop playsinline aria-label="La ligne de construction du Système de Suivi"></video>
 
-  <ol class="line">
-    <li class="now"><span class="dot"></span><span class="step"><b>Les étapes d'un dossier</b><small>Chaque dossier a ses étapes et ses délais</small></span><span class="date">18 déc</span></li>
-    <li class="todo"><span class="dot"></span><span class="step"><b>La liste et le clic « étape suivante »</b><small>L'équipe met un dossier à jour en un clic</small></span><span class="date">23 déc</span></li>
-    <li class="todo"><span class="dot"></span><span class="step"><b>Le dossier sur son téléphone</b><small>Le client voit lui-même où en est son dossier</small></span><span class="date">29 déc</span></li>
-    <li class="todo"><span class="dot"></span><span class="step"><b>WhatsApp à chaque étape</b><small>Un message part quand le dossier avance</small></span><span class="date">4 jan</span></li>
-    <li class="todo"><span class="dot"></span><span class="step"><b>Le test complet</b><small>On vérifie tout avec de vrais cas</small></span><span class="date">11 jan</span></li>
-  </ol>
 
   <h2>Les nouvelles</h2>
   <!-- NOUVELLES : ajouter chaque nouvelle tout en haut, la plus récente d'abord -->
