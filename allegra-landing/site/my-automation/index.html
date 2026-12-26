@@ -14,6 +14,9 @@
 <meta property="og:site_name" content="My automation">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://myautomation.com.de/">
+<link rel="alternate" hreflang="fr" href="https://myautomation.com.de/">
+<link rel="alternate" hreflang="en" href="https://myautomation.com.de/en/">
+<link rel="alternate" hreflang="x-default" href="https://myautomation.com.de/">
 <meta name="robots" content="index, follow">
 <meta name="geo.region" content="CD-HK">
 <meta name="geo.placename" content="Lubumbashi">
@@ -353,7 +356,7 @@ a.btn.wa::before{content:"";width:22px;height:22px;flex:none;border-radius:6px;b
 @media(max-width:900px){.wfhead{grid-template-columns:1fr}.wfsec .tabs{justify-content:flex-start}}
 .canvas-wrap{margin-top:28px;border-radius:var(--r-l);background:#1a1c33 radial-gradient(rgba(255,255,255,.13) 1.2px,transparent 1.2px) 0 0/22px 22px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);overflow-x:auto}
 .canvas{position:relative;min-width:760px;aspect-ratio:1000/460;container-type:inline-size}
-.links{position:absolute;inset:0;width:100%;height:100%}
+svg.links{position:absolute;inset:0;width:100%;height:100%}
 .links path{fill:none;stroke:#8a8fb5;stroke-width:2.4}
 .links .dot{fill:#ffb347;filter:drop-shadow(0 0 6px #ffb347)}
 .links .dot.yes{fill:#25d366;filter:drop-shadow(0 0 6px #25d366)}
@@ -408,6 +411,7 @@ a.btn.wa::before{content:"";width:22px;height:22px;flex:none;border-radius:6px;b
 .vidwide.v169{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
 .vidwide.v169 video{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;border-radius:20px;background:#eef0f7}
 @media(max-width:900px){.vidwide.v169{grid-template-columns:1fr}}
+.lang{display:inline-flex;align-items:center;justify-content:center;min-width:42px;height:38px;padding:0 12px;border-radius:999px;border:1px solid rgba(18,20,42,.16);font-weight:600;font-size:14px;letter-spacing:.04em;color:inherit;text-decoration:none;flex:none;margin-left:auto}.lang:hover{background:rgba(91,87,240,.08)}.nav .lang+.btn{margin-left:10px}
 </style>
 </head>
 <body>
@@ -433,6 +437,7 @@ a.btn.wa::before{content:"";width:22px;height:22px;flex:none;border-radius:6px;b
       <a href="#questions">Questions</a>
       <a href="#contact">Contact</a>
     </nav>
+    <a class="lang" href="/en/" hreflang="en" lang="en" aria-label="English version">EN</a>
     <a class="btn btn-dark wa" href="#">Demander ma démo</a>
   </header>
 
