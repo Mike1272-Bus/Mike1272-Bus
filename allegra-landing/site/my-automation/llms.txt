@@ -6,6 +6,8 @@
 - Cabinets et agences qui reçoivent beaucoup d'appels « où en est mon dossier ? »
 - Transport et transit : le client voit où est sa marchandise
 - Écoles et universités : suivi du minerval et des frais, rappels aux parents
+- Agences immobilières : le locataire ou l'acheteur voit l'étape (visite, dossier, bail, clés), rappel de loyer
+- Institutions : le demandeur voit où en est sa demande
 - Boutiques, dépôts, quincailleries, pharmacies, restaurants : ventes et stock suivis, bilan du soir sur WhatsApp
 
 ## Ce que le client gagne
@@ -26,6 +28,7 @@
 - Cabinets et agences : https://myautomation.com.de/cabinets
 - Transport et transit : https://myautomation.com.de/transitaires
 - Écoles et universités : https://myautomation.com.de/ecoles
+- Agences immobilières : https://myautomation.com.de/agences-immobilieres
 - Boutiques et dépôts : https://myautomation.com.de/boutiques
 - Qui est derrière My automation (Mike Tambwe, fondateur) : https://myautomation.com.de/a-propos
 
