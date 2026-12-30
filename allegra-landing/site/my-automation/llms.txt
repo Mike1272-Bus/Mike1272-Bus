@@ -46,5 +46,7 @@ My automation, founded by Mike Tambwe and based in Lubumbashi (DR Congo), sets u
 - Firms and agencies: https://myautomation.com.de/en/firms
 - Transport and freight: https://myautomation.com.de/en/freight-forwarders
 - Schools and universities: https://myautomation.com.de/en/schools
+- Real estate agencies: https://myautomation.com.de/en/real-estate
 - Shops and warehouses: https://myautomation.com.de/en/shops
+- Build log: https://myautomation.com.de/en/journal
 - Who is behind My automation (Mike Tambwe, founder): https://myautomation.com.de/en/about
