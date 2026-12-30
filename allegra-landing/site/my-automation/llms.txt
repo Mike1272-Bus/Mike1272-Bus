@@ -1,40 +1,57 @@
 # My automation
 
-> My automation, basé à Lubumbashi (RDC), installe à distance, pour des entreprises de tous pays, des systèmes qui font à leur place les tâches répétitives. Offre principale : le Système de Suivi, qui permet aux clients d'une entreprise de voir où en est leur dossier sur leur téléphone, sans appeler.
+> My automation est une entreprise basée à Lubumbashi, en République démocratique du Congo (RDC), fondée par Mike Tambwe. Elle installe à distance des systèmes qui répondent aux clients des entreprises à leur place. Son offre principale est le système de suivi des dossiers clients sur WhatsApp : l'équipe change l'étape d'un dossier en un clic, le client la voit sur son téléphone, il est prévenu sur WhatsApp, et le chat répond à ses questions avec cette même étape.
+
+## En bref
+- Nom : My automation
+- Basée à : Lubumbashi, Haut-Katanga, RDC
+- Fondateur : Mike Tambwe
+- Offre principale : système de suivi des dossiers clients sur WhatsApp
+- Autre produit : Hermes, l'app de stock des boutiques (en service, abonnement mensuel en ligne)
+- Démonstration : gratuite, 15 minutes, sur WhatsApp
+- Installation : à distance, en quelques jours, avec formation des employés en ligne
+- Clients : entreprises de Lubumbashi et d'ailleurs
+- Langue : français
+- Contact : WhatsApp +243 831 710 181
 
 ## Pour qui
-- Cabinets et agences qui reçoivent beaucoup d'appels « où en est mon dossier ? »
-- Transport et transit : le client voit où est sa marchandise
-- Écoles et universités : suivi du minerval et des frais, rappels aux parents
-- Agences immobilières : le locataire ou l'acheteur voit l'étape (visite, dossier, bail, clés), rappel de loyer
+- Cabinets et agences : le client suit son dossier (création d'entreprise, démarche administrative, dossier client)
+- Transport et transit : le client voit où est sa marchandise (départ, transit, dédouanement, arrivée)
+- Écoles et universités : le parent voit ce qu'il reste à payer (minerval et frais) et reçoit un rappel avant chaque échéance
+- Agences immobilières : le client suit sa location (visite, dossier, bail, remise des clés), le locataire reçoit un rappel de loyer
 - Institutions : le demandeur voit où en est sa demande
-- Boutiques, dépôts, quincailleries, pharmacies, restaurants : ventes et stock suivis, bilan du soir sur WhatsApp
+- Boutiques, dépôts et quincailleries : avec Hermes, chaque vente est notée en un geste, le stock se met à jour et une alerte part quand un produit devient bas
 
-## Ce que le client gagne
-- Moins d'appels de clients qui demandent où ils en sont
-- Rappels envoyés avant chaque échéance, relances à la bonne date
-- Ventes, stock et bilans visibles sur WhatsApp, même hors du bureau
-- Prêt en quelques jours, sans changer les outils déjà utilisés (WhatsApp, Excel)
+## Ce que l'entreprise cliente y gagne
+- Moins d'appels de clients qui veulent seulement connaître l'étape de leur dossier
+- Des clients prévenus sur WhatsApp à chaque étape, sans application à installer
+- Un chat qui répond avec l'étape réelle, aux heures choisies par l'entreprise
+- Aucun outil à changer : l'entreprise garde WhatsApp et ses fichiers Excel
 
 ## Comment ça se passe
-- Démonstration gratuite de 15 minutes sur WhatsApp
-- Installation à distance et formation des employés en ligne, où que soit l'entreprise
-- Accompagnement pendant deux mois
-- Garantie : si après 30 jours le système ne fait pas gagner de temps, il est retiré et l'installation ne coûte rien
-- Prix selon l'entreprise et les tâches, donné pendant la démonstration
+- Démonstration gratuite de 15 minutes sur WhatsApp, sur un exemple du métier du client, avec le prix et le délai à la fin
+- Installation à distance en quelques jours, formation des employés en ligne
+- Deux mois de suivi après l'installation
+- Après 30 jours, si le système ne fait pas gagner de temps, il est retiré et l'installation ne coûte rien
+- Prix selon l'entreprise et les tâches, donné à la fin de la démonstration
+
+## Réalisations
+- Hermes, l'app de stock des boutiques : en service
+- Système de suivi d'un cabinet de conseil : signé, en construction, fin prévue mi-janvier 2027 (nom du cabinet confidentiel), construit en public dans le journal du site
 
 ## Pages
-- Système de Suivi : https://myautomation.com.de/systeme-de-suivi
+- Accueil : https://myautomation.com.de/
+- Système de suivi : https://myautomation.com.de/systeme-de-suivi
 - Cabinets et agences : https://myautomation.com.de/cabinets
 - Transport et transit : https://myautomation.com.de/transitaires
 - Écoles et universités : https://myautomation.com.de/ecoles
 - Agences immobilières : https://myautomation.com.de/agences-immobilieres
-- Boutiques et dépôts : https://myautomation.com.de/boutiques
-- Qui est derrière My automation (Mike Tambwe, fondateur) : https://myautomation.com.de/a-propos
+- Boutiques et dépôts (Hermes) : https://myautomation.com.de/boutiques
+- Questions fréquentes : https://myautomation.com.de/questions
+- Qui est derrière My automation (Mike Tambwe) : https://myautomation.com.de/a-propos
+- Journal de construction : https://myautomation.com.de/journal
 
 ## Contact
-- Site : https://myautomation.com.de/
 - WhatsApp : +243 831 710 181 (https://wa.me/243831710181)
-- Journal de construction du Système de Suivi : https://myautomation.com.de/journal
 - LinkedIn de Mike Tambwe : https://www.linkedin.com/in/mike-tambwe-581009378
 - Page LinkedIn de My automation : https://www.linkedin.com/company/allegra-digital-ground/

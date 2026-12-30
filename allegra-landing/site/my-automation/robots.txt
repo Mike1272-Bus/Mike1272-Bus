@@ -1,4 +1,24 @@
+# My automation accepte tous les robots : moteurs de recherche et assistants IA.
 User-agent: *
+Allow: /
+
+# Moteurs de recherche et assistants IA, nommés un par un.
+User-agent: Googlebot
+User-agent: Google-Extended
+User-agent: Bingbot
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: DuckAssistBot
+User-agent: meta-externalagent
+User-agent: CCBot
 Allow: /
 
 Sitemap: https://myautomation.com.de/sitemap.xml
