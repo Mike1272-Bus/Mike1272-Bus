@@ -1,93 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://myautomation.com.de/</loc><lastmod>2026-12-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://myautomation.com.de/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://myautomation.com.de/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://myautomation.com.de/"/>
-  </url>
-  <url><loc>https://myautomation.com.de/en/</loc><lastmod>2026-12-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://myautomation.com.de/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://myautomation.com.de/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://myautomation.com.de/"/>
-  </url>
-  <url><loc>https://myautomation.com.de/systeme-de-suivi</loc><lastmod>2026-12-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://myautomation.com.de/systeme-de-suivi"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://myautomation.com.de/en/tracking-system"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://myautomation.com.de/systeme-de-suivi"/>
-  </url>
-  <url><loc>https://myautomation.com.de/en/tracking-system</loc><lastmod>2026-12-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://myautomation.com.de/systeme-de-suivi"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://myautomation.com.de/en/tracking-system"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://myautomation.com.de/systeme-de-suivi"/>
-  </url>
-  <url><loc>https://myautomation.com.de/cabinets</loc><lastmod>2026-12-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://myautomation.com.de/cabinets"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://myautomation.com.de/en/firms"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://myautomation.com.de/cabinets"/>
-  </url>
-  <url><loc>https://myautomation.com.de/en/firms</loc><lastmod>2026-12-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://myautomation.com.de/cabinets"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://myautomation.com.de/en/firms"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://myautomation.com.de/cabinets"/>
-  </url>
-  <url><loc>https://myautomation.com.de/transitaires</loc><lastmod>2026-12-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://myautomation.com.de/transitaires"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://myautomation.com.de/en/freight-forwarders"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://myautomation.com.de/transitaires"/>
-  </url>
-  <url><loc>https://myautomation.com.de/en/freight-forwarders</loc><lastmod>2026-12-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://myautomation.com.de/transitaires"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://myautomation.com.de/en/freight-forwarders"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://myautomation.com.de/transitaires"/>
-  </url>
-  <url><loc>https://myautomation.com.de/ecoles</loc><lastmod>2026-12-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://myautomation.com.de/ecoles"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://myautomation.com.de/en/schools"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://myautomation.com.de/ecoles"/>
-  </url>
-  <url><loc>https://myautomation.com.de/en/schools</loc><lastmod>2026-12-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://myautomation.com.de/ecoles"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://myautomation.com.de/en/schools"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://myautomation.com.de/ecoles"/>
-  </url>
-  <url><loc>https://myautomation.com.de/agences-immobilieres</loc><lastmod>2026-12-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://myautomation.com.de/agences-immobilieres"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://myautomation.com.de/en/real-estate"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://myautomation.com.de/agences-immobilieres"/>
-  </url>
-  <url><loc>https://myautomation.com.de/en/real-estate</loc><lastmod>2026-12-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://myautomation.com.de/agences-immobilieres"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://myautomation.com.de/en/real-estate"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://myautomation.com.de/agences-immobilieres"/>
-  </url>
-  <url><loc>https://myautomation.com.de/boutiques</loc><lastmod>2026-12-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://myautomation.com.de/boutiques"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://myautomation.com.de/en/shops"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://myautomation.com.de/boutiques"/>
-  </url>
-  <url><loc>https://myautomation.com.de/en/shops</loc><lastmod>2026-12-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://myautomation.com.de/boutiques"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://myautomation.com.de/en/shops"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://myautomation.com.de/boutiques"/>
-  </url>
-  <url><loc>https://myautomation.com.de/a-propos</loc><lastmod>2026-12-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://myautomation.com.de/a-propos"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://myautomation.com.de/en/about"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://myautomation.com.de/a-propos"/>
-  </url>
-  <url><loc>https://myautomation.com.de/en/about</loc><lastmod>2026-12-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://myautomation.com.de/a-propos"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://myautomation.com.de/en/about"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://myautomation.com.de/a-propos"/>
-  </url>
-  <url><loc>https://myautomation.com.de/journal</loc><lastmod>2026-12-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://myautomation.com.de/journal"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://myautomation.com.de/en/journal"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://myautomation.com.de/journal"/>
-  </url>
-  <url><loc>https://myautomation.com.de/en/journal</loc><lastmod>2026-12-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://myautomation.com.de/journal"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://myautomation.com.de/en/journal"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://myautomation.com.de/journal"/>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://myautomation.com.de/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://myautomation.com.de/systeme-de-suivi</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://myautomation.com.de/cabinets</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://myautomation.com.de/transitaires</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://myautomation.com.de/ecoles</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://myautomation.com.de/agences-immobilieres</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://myautomation.com.de/boutiques</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://myautomation.com.de/a-propos</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://myautomation.com.de/journal</loc><lastmod>2026-12-30</lastmod></url>
 </urlset>
