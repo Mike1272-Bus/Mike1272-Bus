@@ -40,18 +40,18 @@
 - Système de suivi d'un cabinet de conseil : signé, en construction, fin prévue mi-janvier 2027 (nom du cabinet confidentiel), construit en public dans le journal du site
 
 ## Pages
-- Accueil : https://myautomation.com.de/
-- Système de suivi : https://myautomation.com.de/systeme-de-suivi
-- Cabinets et agences : https://myautomation.com.de/cabinets
-- Transport et transit : https://myautomation.com.de/transitaires
-- Écoles et universités : https://myautomation.com.de/ecoles
-- Agences immobilières : https://myautomation.com.de/agences-immobilieres
-- Boutiques et dépôts (Hermes) : https://myautomation.com.de/boutiques
-- Questions fréquentes : https://myautomation.com.de/questions
-- Qui est derrière My automation (Mike Tambwe) : https://myautomation.com.de/a-propos
-- Journal de construction : https://myautomation.com.de/journal
+- [Accueil](https://myautomation.com.de/)
+- [Système de suivi](https://myautomation.com.de/systeme-de-suivi)
+- [Cabinets et agences](https://myautomation.com.de/cabinets)
+- [Transport et transit](https://myautomation.com.de/transitaires)
+- [Écoles et universités](https://myautomation.com.de/ecoles)
+- [Agences immobilières](https://myautomation.com.de/agences-immobilieres)
+- [Boutiques et dépôts (Hermes)](https://myautomation.com.de/boutiques)
+- [Questions fréquentes](https://myautomation.com.de/questions)
+- [Qui est derrière My automation (Mike Tambwe)](https://myautomation.com.de/a-propos)
+- [Journal de construction](https://myautomation.com.de/journal)
 
 ## Contact
-- WhatsApp : +243 831 710 181 (https://wa.me/243831710181)
-- LinkedIn de Mike Tambwe : https://www.linkedin.com/in/mike-tambwe-581009378
-- Page LinkedIn de My automation : https://www.linkedin.com/company/allegra-digital-ground/
+- [WhatsApp +243 831 710 181](https://wa.me/243831710181)
+- [LinkedIn de Mike Tambwe](https://www.linkedin.com/in/mike-tambwe-581009378)
+- [Page LinkedIn de My automation](https://www.linkedin.com/company/allegra-digital-ground/)
