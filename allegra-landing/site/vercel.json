@@ -3,6 +3,13 @@
     {
       "src": "^/(.*)$",
       "headers": {
+        "X-Robots-Tag": "noindex"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/(.*)$",
+      "headers": {
         "Strict-Transport-Security": "max-age=63072000; includeSubDomains",
         "X-Content-Type-Options": "nosniff",
         "X-Frame-Options": "SAMEORIGIN",
@@ -13,30 +20,52 @@
     },
     {
       "src": "^/(.*)$",
-      "has": [{ "type": "host", "value": "www.myautomation.com.de" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "www.myautomation.com.de"
+        }
+      ],
       "status": 308,
-      "headers": { "Location": "https://myautomation.com.de/$1" }
+      "headers": {
+        "Location": "https://myautomation.com.de/$1"
+      }
     },
     {
       "src": "^/(.*)$",
-      "has": [{ "type": "host", "value": "my-automation-rdc.vercel.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "my-automation-rdc.vercel.app"
+        }
+      ],
       "status": 308,
-      "headers": { "Location": "https://myautomation.com.de/$1" }
+      "headers": {
+        "Location": "https://myautomation.com.de/$1"
+      }
     },
     {
       "src": "^/journal/$",
       "status": 308,
-      "headers": { "Location": "/journal" }
+      "headers": {
+        "Location": "/journal"
+      }
     },
     {
       "src": "^/assets/fonts/(.*)$",
-      "has": [{ "type": "host", "value": "myautomation.com.de" }],
-      "headers": { "Cache-Control": "public, max-age=31536000, immutable" },
+      "has": [
+        {
+          "type": "host",
+          "value": "myautomation.com.de"
+        }
+      ],
+      "headers": {
+        "Cache-Control": "public, max-age=31536000, immutable"
+      },
       "continue": true
     },
     {
       "src": "^/(.*)$",
-      "has": [{ "type": "host", "value": "myautomation.com.de" }],
       "dest": "/my-automation/$1"
     }
   ]
