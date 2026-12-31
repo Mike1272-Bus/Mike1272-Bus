@@ -50,6 +50,7 @@
 - [Questions fréquentes](https://myautomation.com.de/questions)
 - [Qui est derrière My automation (Mike Tambwe)](https://myautomation.com.de/a-propos)
 - [Journal de construction](https://myautomation.com.de/journal)
+- [Article : comment arrêter les appels des clients qui demandent où en est leur dossier](https://myautomation.com.de/articles/appels-clients-dossier-cabinet)
 
 ## Contact
 - [WhatsApp +243 831 710 181](https://wa.me/243831710181)
