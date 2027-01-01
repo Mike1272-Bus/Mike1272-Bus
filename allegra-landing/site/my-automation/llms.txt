@@ -45,6 +45,7 @@
 - [Cabinets et agences](https://myautomation.com.de/cabinets)
 - [Transport et transit](https://myautomation.com.de/transitaires)
 - [Écoles et universités](https://myautomation.com.de/ecoles)
+- [Institutions et administrations](https://myautomation.com.de/institutions)
 - [Agences immobilières](https://myautomation.com.de/agences-immobilieres)
 - [Boutiques et dépôts (Hermes)](https://myautomation.com.de/boutiques)
 - [Questions fréquentes](https://myautomation.com.de/questions)
