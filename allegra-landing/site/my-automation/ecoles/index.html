@@ -405,7 +405,7 @@ function add(t,h){n++;nm.textContent=n;nm.nextElementSibling.textContent=n>1?'me
 function draw(){st.forEach(function(e,k){e.className='xst'+(k<i?' xdone':k==i?(i==3?' xdone':' xnow'):'');});mi.forEach(function(e,k){e.className=k<=i?'xon':'';});
 r.querySelector('[data-pill]').textContent=S[i];r.querySelector('[data-cur]').textContent='Étape : '+S[i];r.querySelector('[data-log]').textContent=L[i];go.disabled=i==3;go.textContent=i==3?'Minerval soldé':'Enregistrer un paiement';}
 go.addEventListener('click',function(){if(i<3){i++;add(M[i],T[i]);hist(S[i]+' : reçu envoyé au parent',T[i]);draw();}});
-dc.addEventListener('click',function(){if(d)return;d=true;add('Rappel : la prochaine tranche du minerval de Naomi est attendue vendredi.','07:30');hist('Rappel d\'échéance envoyé','07:30');r.querySelector('[data-log]').textContent='Le parent est prévenu avant l\'échéance, sans appel de l\'économat.';});
+dc.addEventListener('click',function(){if(d)return;d=true;add('Rappel : la prochaine tranche du minerval de Naomi est attendue vendredi.','16:30');hist('Rappel d\'échéance envoyé','16:30');r.querySelector('[data-log]').textContent='Le parent est prévenu avant l\'échéance, sans appel de l\'économat.';});
 r.querySelector('[data-rst]').addEventListener('click',function(){i=0;d=false;n=0;ms.innerHTML='';hi.innerHTML='';add(M[0],T[0]);hist('Inscription : message WhatsApp parti',T[0]);draw();});
 hist('Inscription : message WhatsApp parti',T[0]);draw();})();
 </script>
