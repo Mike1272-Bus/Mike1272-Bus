@@ -546,5 +546,5 @@ var o=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isInte
 var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 function fill(){var r=w.getBoundingClientRect(),h=innerHeight,p=(h*.65-r.top)/r.height;w.style.setProperty('--p',Math.max(0,Math.min(1,p)).toFixed(3));}
 if(rm||!('IntersectionObserver' in window)){rows.forEach(function(e){e.classList.add('in')});w.style.setProperty('--p',1);return}
-w.classList.add('js');var o=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');o.unobserve(en.target)}})},{threshold:.35,rootMargin:'0px 0px -10% 0px'});
+w.classList.add('js');var o=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');o.unobserve(en.target)}})},{threshold:0,rootMargin:'0px 0px -6% 0px'});
 rows.forEach(function(e){o.observe(e)});addEventListener('scroll',fill,{passive:true});addEventListener('resize',fill);fill();})();</script></body></html>
