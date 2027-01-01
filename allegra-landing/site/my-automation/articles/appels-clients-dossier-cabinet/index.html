@@ -370,6 +370,78 @@ footer .wrap{flex-direction:column}
 <p>Le prix dépend de votre cabinet et du nombre de dossiers. Vous le connaissez à la fin de la démo, qui est gratuite.</p>
 </div>
 </div></section>
+<section class="sec sim-sec" id="simulation"><div class="wrap">
+<style>
+.sim-sec{background:linear-gradient(180deg,#fff 0%,#eef0ff 100%)}
+.sim-h{max-width:720px}.sim-h p{color:var(--muted);font-size:16.5px;margin-top:10px;line-height:1.6}
+.sim{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:26px;margin-top:30px;align-items:stretch}
+.sim .xpan{background:#fff;border-radius:26px;padding:24px;box-shadow:0 18px 50px rgba(47,63,214,.10);border:1px solid var(--line)}
+.sim .xlab{font-size:12px;text-transform:uppercase;letter-spacing:.06em;font-weight:600;color:var(--muted)}
+.sim .xenv{display:flex;justify-content:space-between;align-items:center;margin-top:12px;padding:14px 16px;border-radius:16px;background:#f4f6fc}
+.sim .xenv b{font-size:16px}.sim .xenv span{font-size:13.5px;color:var(--muted)}
+.sim .xpill{display:inline-block;font-size:13px;font-weight:600;padding:6px 12px 4px;border-radius:999px;background:var(--mintsoft);color:#16806f}
+.sim .xsteps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:18px}
+.sim .xst{text-align:center;font-size:13px;padding:12px 4px 10px;border-radius:14px;background:#f4f6fc;color:var(--muted);font-weight:600;transition:background .3s,color .3s}
+.sim .xst i{display:block;width:12px;height:12px;border-radius:50%;margin:0 auto 7px;border:2px solid #c7ccef;background:#fff;transition:all .3s}
+.sim .xst.xdone{background:var(--mintsoft);color:#16806f}.sim .xst.xdone i{background:var(--mint);border-color:var(--mint)}
+.sim .xst.xnow{background:#e9ecff;color:var(--deep)}.sim .xst.xnow i{border-color:var(--accent);box-shadow:0 0 0 4px rgba(74,92,245,.18)}
+.sim .xacts{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.sim button{font:inherit;cursor:pointer;border:0;border-radius:999px;padding:12px 18px 10px;font-weight:600;font-size:15px}
+.sim .xgo{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(74,92,245,.28)}.sim .xgo:disabled{opacity:.45;cursor:default;box-shadow:none}
+.sim .xdoc{background:#fff;color:var(--ink);border:1px solid var(--line)}.sim .xrst{background:transparent;color:var(--muted);text-decoration:underline;padding-left:6px}
+.sim .xlog{margin-top:18px;font-size:14px;color:var(--muted);line-height:1.5;min-height:42px}
+.sim .xpan{display:flex;flex-direction:column}.sim .xhist{margin-top:auto;padding-top:16px;border-top:1px solid var(--line)}
+.sim .xhrow{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.sim .xk{background:#f4f6fc;border-radius:14px;padding:12px 14px}.sim .xk b{display:block;font-size:22px;color:var(--deep)}.sim .xk span{font-size:12.5px;color:var(--muted)}
+.sim .xh{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-direction:column;gap:6px;font-size:13.5px}.sim .xh li{display:flex;gap:10px;align-items:center}.sim .xh li em{font-style:normal;color:var(--muted);font-size:12.5px;min-width:40px}.sim .xh li i{width:8px;height:8px;border-radius:50%;background:var(--mint);flex:none}
+.sim .xph{background:#0f1a2e;border-radius:34px;padding:12px;max-width:330px;margin:0 auto;width:100%}
+.sim .xscr{background:#efe7dd;border-radius:24px;overflow:hidden;height:100%;min-height:400px;display:flex;flex-direction:column}
+.sim .xwbar{background:#1f8a5b;color:#fff;padding:12px 14px;font-weight:600;font-size:14.5px;display:flex;align-items:center;gap:8px}
+.sim .xwbar small{display:block;font-weight:400;opacity:.85;font-size:11.5px}
+.sim .xesp{background:#fff;margin:10px;border-radius:14px;padding:10px 12px}.sim .xesp .xlab{font-size:10.5px}
+.sim .xesp .xmini{display:flex;gap:4px;margin-top:7px}.sim .xesp .xmini span{flex:1;height:6px;border-radius:4px;background:#e3e4f0;transition:background .3s}
+.sim .xesp .xmini span.xon{background:var(--mint)}.sim .xesp .xcur{font-size:13.5px;font-weight:600;margin-top:6px;color:var(--deep)}
+.sim .xmsgs{flex:1;padding:4px 10px 12px;display:flex;flex-direction:column;gap:8px;overflow:hidden;justify-content:flex-end}
+.sim .xbub{background:#fff;border-radius:12px 12px 12px 4px;padding:9px 11px 6px;font-size:13.5px;line-height:1.4;max-width:88%;box-shadow:0 1px 1px rgba(0,0,0,.08);animation:simin .35s ease}
+.sim .xbub small{display:block;text-align:right;font-size:10.5px;color:#8a8fa8;margin-top:3px}
+@keyframes simin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.sim-sec .xfict{margin-top:14px;font-size:13px;color:var(--muted)}
+@media (max-width:700px){.sim{grid-template-columns:1fr;gap:16px}.sim .xph{order:-1;max-width:300px;border-radius:28px;padding:9px}.sim .xscr{min-height:0;height:290px;border-radius:20px}.sim .xpan{padding:18px}.sim .xst{font-size:11.5px}.sim .xesp{margin:8px}}
+@media (prefers-reduced-motion:reduce){.sim .xbub{animation:none}}
+.xwho{display:flex;align-items:center;gap:10px}.xwho img{width:34px;height:34px;border-radius:50%;object-fit:cover;flex:none}</style>
+<div class="sim-h"><span class="badge">Essayez</span><h2>Faites avancer un dossier, et voyez ce que reçoit votre client</h2><p>Le tableau de bord de votre employé, et le téléphone de votre client. Appuyez sur le bouton bleu et regardez le téléphone.</p></div>
+<div class="sim" data-sim>
+<div class="xpan"><div class="xlab">Votre tableau de bord</div>
+<div class="xenv"><div class="xwho"><img src="/media/v2/av-grace.webp" alt="" width="34" height="34" loading="lazy"><div><b>Statuts SARL</b><br><span>Grace M. · Création de société</span></div></div><span class="xpill" data-pill>Reçu</span></div>
+<div class="xsteps"><div class="xst xnow"><i></i>Reçu</div><div class="xst"><i></i>En analyse</div><div class="xst"><i></i>À signer</div><div class="xst"><i></i>Déposé</div></div>
+<div class="xacts"><button class="xgo" type="button" data-go>Passer à l'étape suivante</button><button class="xdoc" type="button" data-doc>Demander un document</button><button class="xrst" type="button" data-rst>Recommencer</button></div>
+<p class="xlog" data-log aria-live="polite">Le dossier vient d'arriver. Votre client a déjà reçu le premier message.</p>
+<div class="xhist"><div class="xlab">Historique de l'envoi</div><ul class="xh" data-hist></ul><div class="xhrow"><div class="xk"><b data-nmsg>1</b><span>message envoyé au client</span></div><div class="xk"><b>0</b><span>appel pour demander où en est le dossier</span></div></div></div>
+</div>
+<div class="xph" aria-label="Le téléphone du client"><div class="xscr">
+<div class="xwbar"><span>Votre cabinet<small>Message WhatsApp</small></span></div>
+<div class="xesp"><div class="xlab">Espace client · Statuts SARL</div><div class="xmini"><span class="xon"></span><span></span><span></span><span></span></div><div class="xcur" data-cur>Étape : Reçu</div></div>
+<div class="xmsgs" data-msgs><div class="xbub">Nous avons bien reçu votre dossier pour les statuts SARL. Prochaine étape : analyse.<small>08:30</small></div></div>
+</div></div>
+</div>
+<p class="xfict">Simulation : le client, le dossier et les messages sont des exemples.</p>
+<script>
+(function(){var r=document.querySelector('[data-sim]');if(!r)return;
+var S=['Reçu','En analyse','À signer','Déposé'];
+var M=['Nous avons bien reçu votre dossier pour les statuts SARL. Prochaine étape : analyse.','Votre dossier est en analyse. On vous prévient dès qu\'il est prêt à signer.','Vos statuts sont prêts à signer. Passez au cabinet avec votre pièce d\'identité.','Votre dossier est déposé. On vous prévient dès que le document officiel est prêt.'];
+var L=['Le dossier vient d\'arriver. Votre client a déjà reçu le premier message.','Un clic, et le client sait que son dossier avance. Il n\'a pas besoin d\'appeler.','Le client sait qu\'il doit venir signer, et ce qu\'il doit apporter.','Dossier déposé. Le client est prévenu sans que personne ne décroche le téléphone.'];
+var T=['08:30','10:15','15:40','09:20'];var i=0,d=false;
+var st=r.querySelectorAll('.xst'),mi=r.querySelectorAll('.xmini span'),ms=r.querySelector('[data-msgs]'),go=r.querySelector('[data-go]'),dc=r.querySelector('[data-doc]');
+var hi=r.querySelector('[data-hist]'),nm=r.querySelector('[data-nmsg]'),n=1;
+function hist(t,h){var li=document.createElement('li');var e=document.createElement('em');e.textContent=h;var d=document.createElement('i');li.appendChild(e);li.appendChild(d);li.appendChild(document.createTextNode(t));hi.appendChild(li);while(hi.children.length>5)hi.removeChild(hi.firstChild);}
+function add(t,h){n++;nm.textContent=n;nm.nextElementSibling.textContent=n>1?'messages envoyés au client':'message envoyé au client';var b=document.createElement('div');b.className='xbub';b.textContent=t;var s=document.createElement('small');s.textContent=h;b.appendChild(s);ms.appendChild(b);while(ms.children.length>4)ms.removeChild(ms.firstChild);}
+function draw(){st.forEach(function(e,k){e.className='xst'+(k<i?' xdone':k==i?(i==3?' xdone':' xnow'):'');});mi.forEach(function(e,k){e.className=k<=i?'xon':'';});
+r.querySelector('[data-pill]').textContent=S[i];r.querySelector('[data-cur]').textContent='Étape : '+S[i];r.querySelector('[data-log]').textContent=L[i];go.disabled=i==3;go.textContent=i==3?'Dossier déposé':'Passer à l\'étape suivante';}
+go.addEventListener('click',function(){if(i<3){i++;add(M[i],T[i]);hist(S[i]+' : message WhatsApp parti',T[i]);draw();}});
+dc.addEventListener('click',function(){if(d)return;d=true;add('Il nous manque la copie de votre pièce d\'identité. Vous pouvez l\'envoyer ici.','11:05');hist('Pièce d\'identité demandée','11:05');r.querySelector('[data-log]').textContent='Le client reçoit la demande tout de suite, avant que le dossier reste bloqué.';});
+r.querySelector('[data-rst]').addEventListener('click',function(){i=0;d=false;n=0;ms.innerHTML='';hi.innerHTML='';add(M[0],T[0]);hist('Reçu : message WhatsApp parti',T[0]);draw();});
+hist('Reçu : message WhatsApp parti',T[0]);draw();})();
+</script>
+</div></section>
 <section class="contact" id="contact"><div class="wrap"><div class="cbox"><div>
 <h2>15 minutes pour voir le système sur un dossier de votre cabinet</h2>
 <p class="sub">Écrivez-nous sur WhatsApp ou laissez vos coordonnées. On vous répond sur WhatsApp.</p>
