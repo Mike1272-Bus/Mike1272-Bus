@@ -49,7 +49,7 @@ h1{margin:0;font-size:30px}.sub{color:var(--muted);font-size:14px}
 .tl{list-style:none;margin:6px 0 0;padding:0}.tl li{display:grid;grid-template-columns:16px 54px 1fr auto;gap:8px;align-items:center;padding:8px 0;position:relative}
 .tl li:before{content:"";width:11px;height:11px;border-radius:50%;background:var(--acc)}.tl li.al:before{background:var(--mint);width:14px;height:14px}
 .tl .h{color:var(--muted);font-weight:700;font-size:12px}
-.mail{margin-top:12px;border:1px solid #d6dcfa;background:#f8f9ff;border-radius:14px;padding:14px;border-top:5px solid transparent;border-image:linear-gradient(90deg,var(--acc),var(--mint)) 1 stretch;border-image-slice:1}
+.mail{margin-top:12px;border:1px solid #d6dcfa;background:#f8f9ff;border-radius:14px;padding:16px 14px 14px;position:relative;overflow:hidden}.mail:before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--acc),var(--mint))}
 .mail p{margin:2px 0;color:var(--muted);font-size:13px}.mail b{font-size:15px;color:var(--ink)}
 .lst .it{margin:0 0 14px}.lst .top2{display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:14px;gap:8px}
 .lst .bar{height:8px;border-radius:4px;background:#eceef8;margin-top:6px;overflow:hidden}.lst .bar i{display:block;height:100%;border-radius:4px;background:linear-gradient(90deg,var(--acc),var(--sky))}
@@ -61,7 +61,7 @@ h1{margin:0;font-size:30px}.sub{color:var(--muted);font-size:14px}
 #login .msg{color:var(--muted);font-size:14px;min-height:20px}
 @media (max-width:1100px){.k4{grid-template-columns:repeat(2,1fr)}.mid,.b3{grid-template-columns:1fr}}
 @media (max-width:760px){.app{grid-template-columns:1fr}aside{position:static;height:auto;flex-direction:row;flex-wrap:wrap;align-items:center;padding:14px}aside .wm{margin:0 auto 0 4px}aside nav,aside .side-card,aside .note{display:none}
-main{padding:18px 12px}h1{font-size:24px}.kpi .v{font-size:30px}.row{grid-template-columns:44px 1fr;gap:10px}.row .av{width:42px;height:42px}.row .sc,.row .acts{grid-column:2}.acts{flex-direction:row}}
+main{padding:18px 12px}h1{font-size:24px}.kpi{flex-direction:column;gap:6px}.kpi .v{font-size:30px}.bars{height:30px}.k4{gap:10px}.card{padding:16px}.row{grid-template-columns:44px 1fr;gap:10px}.row .av{width:42px;height:42px}.row .sc,.row .acts{grid-column:2}.acts{flex-direction:row}}
 </style></head><body>
 <div id="login" hidden><div class="card"><img src="/media/v2/wordmark-s.webp" alt="My automation" width="190" height="28">
 <h1 style="font-size:22px">Visiteurs du site</h1><p class="sub">Entre ton adresse email. Tu reçois un lien pour ouvrir le tableau, sans mot de passe.</p>
